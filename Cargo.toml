@@ -1,0 +1,3 @@
+[workspace]
+members = ["contracts/payout-policy"]
+resolver = "2"
