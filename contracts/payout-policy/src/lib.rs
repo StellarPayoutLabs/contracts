@@ -38,3 +38,5 @@ mod test {
         assert_eq!(blocked, symbol_short!("block"));
     }
 }
+
+mod test;
